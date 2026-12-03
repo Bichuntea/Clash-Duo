@@ -115,8 +115,6 @@ Clash Duo 让你独立选择加速入口和落地出口。把已购的 HTTP 或 
 
 应用流量通过系统代理或 TUN 进入本机 Mihomo。需要代理的流量在链式模式下先到加速节点，再由落地节点访问目标；普通模式经过一个节点。界面展示当前路径、测速和出口信息，订阅与偏好保存在本机。
 
-[下载对应版本的源码](https://github.com/Bichuntea/Clash-Duo/releases/download/v1.0.0/ClashDuo-1.0.0-source.zip)
-
 ## 反馈问题
 
 欢迎在 [问题反馈区](https://github.com/Bichuntea/Clash-Duo/issues) 提交复现步骤。请注明客户端版本、Windows 版本、链式或普通模式，以及系统代理或 TUN。附截图或错误信息时，请遮盖订阅链接、代理密码和完整出口 IP。
