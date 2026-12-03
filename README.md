@@ -1,35 +1,28 @@
 <p align="center">
-  <img src="docs/images/clash-duo-residential-banner.png" width="920" alt="Clash Duo，将住宅 IP 作为落地出口，接入已购 HTTP 或 SOCKS5 代理">
+  <img src="native/assets/logo/clash-duo-brand.png" width="90" height="90" alt="Clash Duo 原始猫形 Logo">
 </p>
 
 <h1 align="center">Clash Duo</h1>
 
-<p align="center"><strong>把已购的 HTTP 或 SOCKS5 住宅代理接入链路，作为落地出口。</strong></p>
+<p align="center">Windows 链式代理客户端</p>
 
 <p align="center">
   <a href="https://github.com/Bichuntea/Clash-Duo/releases/download/v1.0.0/ClashDuo-1.0.0-win-x64-setup.exe"><strong>下载 1.0.0 · Windows x64 安装版</strong></a>
   · <a href="https://github.com/Bichuntea/Clash-Duo/releases/download/v1.0.0/ClashDuo-1.0.0-win-x64.zip">便携版</a>
   · <a href="https://github.com/Bichuntea/Clash-Duo/releases">查看发行版</a>
-  · <a href="#接入已购的-http--socks5-住宅代理">住宅代理接入指南</a>
 </p>
 
 <p align="center">
-  <img src="docs/images/首页链式.png" width="800" alt="Clash Duo 首页，展示已连接状态、出口 IP、加速节点与落地节点">
+  <a href="#三步开始">快速开始</a>
+  · <a href="#接入已购的-http--socks5-住宅代理">住宅代理接入指南</a>
+  · <a href="#界面预览">界面预览</a>
 </p>
 
-> 界面截图使用演示数据。安装包提供客户端与运行组件，连接时请导入自己的订阅或节点。
+<p align="center">
+  <img src="docs/images/clash-duo-residential-banner.png" width="920" alt="以住宅 IP 作为落地出口。本机经加速节点连接已购的 HTTP 或 SOCKS5 住宅代理。">
+</p>
 
-## 项目简介
-
-Clash Duo 以链式模式为主要使用方式。自选加速入口，再把已购的 HTTP 或 SOCKS5 住宅代理设为落地出口。首页可核对连接路径、各节点延迟、完整链路延迟和实际出口 IP。只用一个节点时，也可以切换到普通模式。
-
-| 你想做什么 | 对应功能 |
-| --- | --- |
-| 使用已购的住宅代理 | 加速入口和落地出口独立管理，可将 HTTP 或 SOCKS5 住宅代理设为落地出口 |
-| 对比候选节点 | 节点列表支持单测和一键全测，结果可保留 |
-| 确认实际出口 | 查看 IPv4、IPv6 与归属详情，支持隐藏 IP 和自动刷新 |
-| 排查连接问题 | 在同一页切换实际规则和实时日志，查看匹配目标和运行消息 |
-| 使用单个节点 | 切换普通模式，选择一组订阅中的节点即可连接 |
+Clash Duo 让你独立选择加速入口和落地出口。把已购的 HTTP 或 SOCKS5 住宅代理设为落地节点后，可以在首页查看实际出口、归属和完整链路延迟。日常只用一个节点时，可以切换到普通模式。
 
 ## 三步开始
 
@@ -82,6 +75,14 @@ Clash Duo 以链式模式为主要使用方式。自选加速入口，再把已�
 | 虚拟网卡（TUN） | 用于需要虚拟网卡接管的场景，首次安装组件时由 Windows 管理员确认 |
 
 ## 界面预览
+
+> 界面截图使用演示数据。连接时请导入自己的订阅或节点。
+
+### 链式连接与出口 IP
+
+首页展示加速节点、落地节点和完整链路延迟。出口 IP 区域支持查看 IPv4、IPv6 与归属详情，也可隐藏和自动刷新地址。
+
+<p align="center"><img src="docs/images/首页链式.png" width="900" alt="Clash Duo 首页，展示已连接状态、出口 IP、加速节点与落地节点"></p>
 
 ### 两组订阅，分别管理
 
