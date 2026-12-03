@@ -16,7 +16,8 @@
     "desktop": "node src/desktop.js",
     "build:portable": "node scripts/build-portable.js",
     "client": "node src/client.js",
-    "build:client": "node scripts/build-glass-client.mjs --extract"
+    "build:client": "node scripts/build-glass-client.mjs --extract",
+    "build:installer": "node scripts/build-installer.mjs"
   },
   "dependencies": {
     "yaml": "^2.9.1"

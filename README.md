@@ -4,10 +4,11 @@
 
 <h1 align="center">Clash Duo</h1>
 
-<p align="center"><strong>一个同时支持普通代理与链式代理的 Windows 便携客户端。</strong></p>
+<p align="center"><strong>为链式代理打造的 Windows 客户端，让加速入口和落地出口各自可选、路径可见。</strong></p>
 
 <p align="center">
-  <a href="https://github.com/Bichuntea/Clash-Duo/releases/download/v1.0.0/ClashDuo-1.0.0-win-x64.zip"><strong>下载 1.0.0 · Windows x64</strong></a>
+  <a href="https://github.com/Bichuntea/Clash-Duo/releases/download/v1.0.0/ClashDuo-1.0.0-win-x64-setup.exe"><strong>下载 1.0.0 · Windows x64 安装版</strong></a>
+  · <a href="https://github.com/Bichuntea/Clash-Duo/releases/download/v1.0.0/ClashDuo-1.0.0-win-x64.zip">便携版</a>
   · <a href="https://github.com/Bichuntea/Clash-Duo/releases">查看发行版</a>
   · <a href="#三步开始">快速开始</a>
 </p>
@@ -16,36 +17,36 @@
   <img src="docs/images/首页链式.png" width="800" alt="Clash Duo 首页，展示已连接状态、出口 IP、加速节点与落地节点">
 </p>
 
-> 界面截图使用演示数据。便携包提供客户端与运行组件，连接时请导入自己的订阅或节点。
+> 界面截图使用演示数据。安装包提供客户端与运行组件，连接时请导入自己的订阅或节点。
 
 ## 项目简介
 
-Clash Duo 将订阅、节点选择、连接路径、测速、出口 IP、规则和日志集中在一个窗口内。普通模式适合直接使用一组节点。需要分别管理加速入口与落地出口时，可切换到链式模式，在首页查看两个节点及其延迟。
+Clash Duo 以链式模式为主要使用方式。加速入口与落地出口各自管理、各自选择，首页直接显示当前路径、独立延迟、完整链路延迟和出口 IP。只用一个节点时，也可以切换到普通模式。
 
 | 你想做什么 | 对应功能 |
 | --- | --- |
-| 快速使用现有订阅 | 导入订阅，选择普通模式和一个节点即可连接 |
 | 分别管理入口与出口 | 加速订阅、落地订阅独立管理，首页显示完整路径 |
 | 对比候选节点 | 节点列表支持单测和一键全测，结果可保留 |
 | 确认实际出口 | 查看 IPv4、IPv6 与归属详情，支持隐藏 IP 和自动刷新 |
 | 排查连接问题 | 在同一页切换实际规则和实时日志，查看匹配目标和运行消息 |
+| 使用单个节点 | 切换普通模式，选择一组订阅中的节点即可连接 |
 
 ## 三步开始
 
-1. 下载 [Windows x64 便携包](https://github.com/Bichuntea/Clash-Duo/releases/download/v1.0.0/ClashDuo-1.0.0-win-x64.zip)，**完整解压**后运行 `ClashDuo.exe`。第一次启动时，程序会从包内准备运行组件。
-2. 打开「订阅」，点击「添加」。支持订阅链接、节点链接、粘贴 YAML、导入 YAML 文件，也可手动录入 HTTP 或 SOCKS5 节点。
-3. 返回首页。普通模式选择一个加速节点或分组。链式模式分别选择加速节点和落地节点。初次使用可选「系统代理」，然后点击「连接」。
+1. 下载并运行 [Windows x64 安装程序](https://github.com/Bichuntea/Clash-Duo/releases/download/v1.0.0/ClashDuo-1.0.0-win-x64-setup.exe)，完成后从开始菜单打开 Clash Duo。使用便携版时，请完整解压后运行 `ClashDuo.exe`。
+2. 在「订阅」里分别添加加速订阅和落地订阅。支持订阅链接、节点链接、粘贴 YAML、导入 YAML 文件，也可手动录入 HTTP 或 SOCKS5 节点。
+3. 返回首页，选择「链式模式」，分别选定加速与落地节点，再点击「连接」。只准备了一组节点时，可选择普通模式。初次使用可以选择「系统代理」。
 
 **系统要求**为 Windows 10 或 11 x64、.NET Framework 4.6.2 或更高版本。玻璃界面使用 Microsoft Edge WebView2 Runtime。运行时不可用时，客户端会进入兼容界面。
 
-## 普通模式与链式模式
+## 链式模式与普通模式
 
 | 模式 | 连接路径 | 使用场景 |
 | --- | --- | --- |
-| 普通模式 | 本机 → 加速节点 → 目标网站 | 日常使用一份订阅，快速在节点和分组之间切换 |
 | 链式模式 | 本机 → 加速节点 → 落地节点 → 目标网站 | 分别选择入口和出口，并独立维护两组订阅 |
+| 普通模式 | 本机 → 加速节点 → 目标网站 | 日常使用一份订阅，快速在节点和分组之间切换 |
 
-「普通 / 链式」决定**连接经过几个节点**，「系统代理 / 虚拟网卡」决定**本机流量怎样进入客户端**。连接后还可以按用途选择「规则」「全局」或「直连」。
+「链式 / 普通」决定**连接经过几个节点**，「系统代理 / 虚拟网卡」决定**本机流量怎样进入客户端**。连接后还可以按用途选择「规则」「全局」或「直连」。
 
 | 接管方式 | 使用说明 |
 | --- | --- |
@@ -81,28 +82,12 @@ Clash Duo 将订阅、节点选择、连接路径、测速、出口 IP、规则�
 - **更新 Mihomo**　点击「检查内核」。系统代理使用的 Mihomo 可以在断开连接后手动更新。TUN 服务使用随包校验的固定 Mihomo v1.19.33。
 - **迁移数据**　退出旧版，再按[便携版使用说明](docs/PORTABLE_GUIDE.md)迁移订阅、偏好和模式。使用后的 `data` 目录可能包含订阅链接和代理凭据，请仅在本机保管。
 
-## 项目方案
+## 网络如何工作
 
-```mermaid
-flowchart LR
-    A["Windows 桌面窗口<br/>WebView2 界面"] --> B["本地 Node.js 服务<br/>管理订阅、测速与状态"]
-    B --> C["系统代理<br/>Mihomo 核心"]
-    B --> D["受限本机通道<br/>TUN 服务与固定 Mihomo 核心"]
-    C --> E["选定的节点或链路"]
-    D --> E
-```
+应用流量通过系统代理或 TUN 进入本机 Mihomo。需要代理的流量在链式模式下先到加速节点，再由落地节点访问目标；普通模式经过一个节点。界面展示当前路径、测速和出口信息，订阅与偏好保存在本机。
 
-Windows 桌面外壳负责窗口、托盘与原生交互。WebView2 加载随包页面，本地服务维护订阅与状态，Mihomo 执行代理连接。TUN 组件通过受限的本机服务接管流量。订阅和偏好保存在便携目录，客户端界面无需从远端网页加载。
-
-| 目录 | 内容 |
-| --- | --- |
-| `native/` | Windows 窗口、托盘、TUN 组件与 WebView2 页面 |
-| `src/` | 本机服务、订阅处理、路由生成、测速和更新 |
-| `test/` | 订阅、规则、测速、更新与 TUN 测试 |
-| `scripts/` | Windows 便携版构建脚本 |
-
-对应版本源码可从[源码附件](https://github.com/Bichuntea/Clash-Duo/releases/download/v1.0.0/ClashDuo-1.0.0-source.zip)下载。正式便携构建依赖已校验的基础包、WebView2 SDK 和地理规则文件，路径与校验值见[构建脚本](scripts/build-glass-client.mjs)。第三方组件、源码及许可文件见随包说明。
+[下载对应版本的源码](https://github.com/Bichuntea/Clash-Duo/releases/download/v1.0.0/ClashDuo-1.0.0-source.zip)
 
 ## 反馈问题
 
-欢迎在 [问题反馈区](https://github.com/Bichuntea/Clash-Duo/issues) 提交复现步骤。请注明客户端版本、Windows 版本、普通或链式模式，以及系统代理或 TUN。附截图或错误信息时，请遮盖订阅链接、代理密码和完整出口 IP。
+欢迎在 [问题反馈区](https://github.com/Bichuntea/Clash-Duo/issues) 提交复现步骤。请注明客户端版本、Windows 版本、链式或普通模式，以及系统代理或 TUN。附截图或错误信息时，请遮盖订阅链接、代理密码和完整出口 IP。
