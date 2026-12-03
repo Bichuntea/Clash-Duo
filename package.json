@@ -1,0 +1,24 @@
+{
+  "name": "clash-duo-config-generator",
+  "version": "1.0.0",
+  "clashDuoUpdates": {
+    "repository": "Bichuntea/Clash-Duo",
+    "branch": "main"
+  },
+  "private": true,
+  "type": "module",
+  "bin": {
+    "clash-duo": "./src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "test": "node --test",
+    "desktop": "node src/desktop.js",
+    "build:portable": "node scripts/build-portable.js",
+    "client": "node src/client.js",
+    "build:client": "node scripts/build-glass-client.mjs --extract"
+  },
+  "dependencies": {
+    "yaml": "^2.9.1"
+  }
+}

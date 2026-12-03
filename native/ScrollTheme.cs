@@ -1,0 +1,30 @@
+using System;
+using System.Drawing;
+using System.Drawing.Drawing2D;
+using System.Runtime.CompilerServices;
+using System.Runtime.InteropServices;
+using System.Windows.Forms;
+// Restyles the OWN control's existing scrollbar. Native hit-testing, thumb
+// dragging, keyboard, wheel, touchpad and UIA remain owned by Windows.
+internal sealed class DuoScrollTheme:NativeWindow {
+ readonly Control owner;bool painting;
+ static readonly ConditionalWeakTable<Control,DuoScrollTheme> Installed=new ConditionalWeakTable<Control,DuoScrollTheme>();
+ [StructLayout(LayoutKind.Sequential)] struct Rect{public int Left,Top,Right,Bottom;}
+ [StructLayout(LayoutKind.Sequential)] struct BarInfo{public int Size;public Rect Rect;public int Line,ThumbTop,ThumbBottom,Reserved;[MarshalAs(UnmanagedType.ByValArray,SizeConst=6)]public uint[] State;}
+ [StructLayout(LayoutKind.Sequential)] struct MouseTrack{public int Size,Flags;public IntPtr Window;public uint Hover;}
+ [DllImport("user32.dll")] static extern bool GetScrollBarInfo(IntPtr window,int id,ref BarInfo info);
+ [DllImport("user32.dll")] static extern bool GetWindowRect(IntPtr window,out Rect rect);
+ [DllImport("user32.dll")] static extern IntPtr GetWindowDC(IntPtr window);
+ [DllImport("user32.dll")] static extern int ReleaseDC(IntPtr window,IntPtr dc);
+ [DllImport("user32.dll")] static extern short GetKeyState(int key);
+ [DllImport("user32.dll")] static extern bool TrackMouseEvent(ref MouseTrack track);
+ DuoScrollTheme(Control control){owner=control;owner.HandleCreated+=(s,e)=>Attach();owner.HandleDestroyed+=(s,e)=>ReleaseHandle();owner.Disposed+=(s,e)=>ReleaseHandle();owner.ControlAdded+=(s,e)=>Install(e.Control);Attach();}
+ void Attach(){if(owner.IsHandleCreated&&!owner.IsDisposed&&Handle!=owner.Handle){if(Handle!=IntPtr.Zero)ReleaseHandle();AssignHandle(owner.Handle);}}
+ public static void Install(Control parent){if(parent.IsDisposed)return;if(parent is ScrollableControl||parent is TextBoxBase||parent is DataGridView||parent is ScrollBar)Installed.GetValue(parent,c=>new DuoScrollTheme(c));foreach(Control child in parent.Controls)Install(child);}
+ protected override void WndProc(ref Message message){base.WndProc(ref message);if(owner.IsDisposed||painting||SystemInformation.HighContrast)return;int msg=message.Msg;if(msg==0xA0){var track=new MouseTrack{Size=Marshal.SizeOf(typeof(MouseTrack)),Flags=0x12,Window=Handle};TrackMouseEvent(ref track);}if(msg==0x317&&message.WParam!=IntPtr.Zero){Paint(message.WParam);return;}if(msg==0xF||msg==0x85||msg==0xA0||msg==0xA1||msg==0xA2||msg==0x200||msg==0x201||msg==0x202||msg==0x2A2||msg==0x114||msg==0x115||msg==0x20A){IntPtr dc=GetWindowDC(Handle);if(dc!=IntPtr.Zero)try{Paint(dc);}finally{ReleaseDC(Handle,dc);}}}
+ void Paint(IntPtr dc){painting=true;try{Rect window;if(!GetWindowRect(Handle,out window))return;using(var graphics=Graphics.FromHdc(dc)){graphics.SmoothingMode=SmoothingMode.AntiAlias;if(owner is ScrollBar){var scroll=(ScrollBar)owner;Draw(graphics,window,-4,scroll is VScrollBar);}else{Draw(graphics,window,-5,true);Draw(graphics,window,-6,false);}}}catch{/* Original Windows scrollbar remains the fallback. */}finally{painting=false;}}
+ void Draw(Graphics graphics,Rect window,int id,bool vertical){var info=new BarInfo{Size=Marshal.SizeOf(typeof(BarInfo)),State=new uint[6]};if(!GetScrollBarInfo(Handle,id,ref info)||(info.State[0]&0x18000)!=0)return;var rect=new Rectangle(info.Rect.Left-window.Left,info.Rect.Top-window.Top,info.Rect.Right-info.Rect.Left,info.Rect.Bottom-info.Rect.Top);if(rect.Width<1||rect.Height<1)return;Color bg=owner.BackColor;if(owner is ScrollBar&&owner.Parent is DataGridView)bg=((DataGridView)owner.Parent).BackgroundColor;bool dark=bg.GetBrightness()<.4F;if(bg.A<255)bg=DuoPalette.Card;using(var brush=new SolidBrush(bg))graphics.FillRectangle(brush,rect);Point pointer=Cursor.Position;bool over=pointer.X>=info.Rect.Left&&pointer.X<info.Rect.Right&&pointer.Y>=info.Rect.Top&&pointer.Y<info.Rect.Bottom;int thickness=Math.Max(4,(vertical?rect.Width:rect.Height)*(over?8:6)/17);int mid=vertical?rect.X+rect.Width/2:rect.Y+rect.Height/2;var track=vertical?new Rectangle(mid-thickness/2,rect.Y+info.Line,thickness,Math.Max(1,rect.Height-2*info.Line)):new Rectangle(rect.X+info.Line,mid-thickness/2,Math.Max(1,rect.Width-2*info.Line),thickness);using(var path=DuoCard.Shape(track,thickness/2))using(var brush=new SolidBrush(dark?Color.FromArgb(47,57,69):Color.FromArgb(231,237,241)))graphics.FillPath(brush,path);
+  if(info.ThumbBottom>info.ThumbTop){var thumb=vertical?new Rectangle(mid-thickness/2,rect.Y+info.ThumbTop,thickness,info.ThumbBottom-info.ThumbTop):new Rectangle(rect.X+info.ThumbTop,mid-thickness/2,info.ThumbBottom-info.ThumbTop,thickness);Point cursor=owner.PointToClient(Cursor.Position);bool hover=vertical?cursor.X>=owner.ClientSize.Width&&rect.Contains(cursor):cursor.Y>=owner.ClientSize.Height&&rect.Contains(cursor);if(owner is ScrollBar)hover=owner.ClientRectangle.Contains(cursor);bool pressed=hover&&GetKeyState(1)<0;Color color=!owner.Enabled||(info.State[0]&1)!=0?Color.FromArgb(210,220,227):dark?Color.FromArgb(hover?165:126,hover?180:141,hover?193:155):pressed?Color.FromArgb(111,133,151):hover?Color.FromArgb(151,169,182):Color.FromArgb(180,195,206);using(var path=DuoCard.Shape(thumb,thickness/2))using(var brush=new SolidBrush(color))graphics.FillPath(brush,path);}
+  using(var pen=new Pen(dark?Color.FromArgb(164,180,193):Color.FromArgb(134,153,168),1)){int d=Math.Max(2,thickness/3);if(vertical){int top=rect.Top+info.Line/2,bottom=rect.Bottom-info.Line/2;graphics.DrawLines(pen,new[]{new Point(mid-d,top+d/2),new Point(mid,top-d/2),new Point(mid+d,top+d/2)});graphics.DrawLines(pen,new[]{new Point(mid-d,bottom-d/2),new Point(mid,bottom+d/2),new Point(mid+d,bottom-d/2)});}else{int left=rect.Left+info.Line/2,right=rect.Right-info.Line/2;graphics.DrawLines(pen,new[]{new Point(left+d/2,mid-d),new Point(left-d/2,mid),new Point(left+d/2,mid+d)});graphics.DrawLines(pen,new[]{new Point(right-d/2,mid-d),new Point(right+d/2,mid),new Point(right-d/2,mid+d)});}}
+ }
+}

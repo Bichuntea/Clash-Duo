@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clash Duo</title><style>
+:root{font-family:system-ui,"Microsoft YaHei",sans-serif;color:#15233a;background:#f2f5fa}*{box-sizing:border-box}body{margin:0;padding:24px}main{max-width:900px;margin:auto}section{background:white;border:1px solid #dce3ed;border-radius:14px;padding:24px;margin:18px 0;box-shadow:0 8px 24px #193b6a0a}h1{margin:0 0 8px}h2{font-size:20px;margin:0 0 12px}p{line-height:1.55}.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.pill{padding:12px;background:#edf5ff;border-radius:9px}.notice{padding:12px 15px;background:#fff7df;border-radius:9px;min-height:45px}label{display:block;margin:14px 0 6px;font-weight:600}select,textarea,button{font:inherit}select,textarea{width:100%;padding:10px;border:1px solid #aab8c8;border-radius:8px}textarea{height:180px;resize:vertical;font:14px/1.5 Consolas,monospace}button{padding:10px 18px;border:0;border-radius:8px;background:#1467c6;color:white;cursor:pointer;margin:8px 8px 0 0}.secondary{background:#556579}.danger{background:#b43e43}.row{display:flex;flex-wrap:wrap;align-items:center;gap:8px}.small{color:#54657b;font-size:14px}input[type=checkbox]{margin-right:7px}a{color:#1467c6}@media(max-width:650px){.grid{grid-template-columns:1fr}}
+</style></head><body><main>
+<h1>Clash Duo</h1><p>本机 → <strong>{{FRONT_NAME}}</strong> → 所选后置节点 → 目标网站</p>
+<div class="grid"><div class="pill">连接状态：<strong>{{CONNECTION_STATE}}</strong></div><div class="pill">Windows 系统代理：<strong>{{SYSTEM_PROXY}}</strong></div></div>
+<p class="notice" role="status">{{ACTION_MESSAGE}}</p><p class="small">{{IMPORT_NOTICE}}</p>
+<section><h2>连接链路</h2><p>输入后置节点链接、单节点 YAML 或 Clash/Mihomo YAML 订阅地址。订阅会先列出节点供选择；连接前再次按名称精确匹配。订阅更新后请断开并重新连接以刷新节点。</p>
+<form method="post" action="/prepare" autocomplete="off"><input type="hidden" name="_csrf" value="{{FORM_TOKEN}}">
+<label for="kind">输入类型</label><select id="kind" name="kind"><option value="auto">自动识别</option><option value="proxy">SOCKS5/HTTP(S) 节点链接</option><option value="node">单节点 YAML</option><option value="subscription">订阅地址（连接时刷新）</option><option value="snapshot">订阅地址（静态快照）</option><option value="subscription-yaml">粘贴订阅 YAML（静态）</option></select>
+<label for="input">后置节点或订阅</label><textarea id="input" name="input" required spellcheck="false" placeholder="socks5://user:password@host.example:1080"></textarea>
+<label class="small"><input type="checkbox" name="override-proxy">我确认替换当前其他程序的系统代理设置</label>
+<button type="submit">连接并启用系统代理</button></form>
+<form method="post" action="/disconnect"><input type="hidden" name="_csrf" value="{{FORM_TOKEN}}"><button class="danger" type="submit">断开并恢复系统代理</button></form></section>
+<section><h2>系统代理与检测</h2><p class="small">内核代理端口：127.0.0.1:17890。连接失败时不会自动改为直连；请点击断开以恢复此前设置。</p>
+<div class="row"><form method="post" action="/system-proxy"><input type="hidden" name="_csrf" value="{{FORM_TOKEN}}"><input type="hidden" name="enabled" value="on"><button type="submit">启用系统代理</button></form><form method="post" action="/system-proxy"><input type="hidden" name="_csrf" value="{{FORM_TOKEN}}"><input type="hidden" name="enabled" value="off"><button class="secondary" type="submit">关闭系统代理</button></form></div>
+<div class="row"><form method="post" action="/check"><input type="hidden" name="_csrf" value="{{FORM_TOKEN}}"><input type="hidden" name="kind" value="front"><button class="secondary" type="submit">检查前置</button></form><form method="post" action="/check"><input type="hidden" name="_csrf" value="{{FORM_TOKEN}}"><input type="hidden" name="kind" value="back"><button class="secondary" type="submit">检查后置</button></form><form method="post" action="/check"><input type="hidden" name="_csrf" value="{{FORM_TOKEN}}"><input type="hidden" name="kind" value="ip"><button class="secondary" type="submit">检查最终出口 IP</button></form></div></section>
+<section><h2>前置配置</h2><p>当前前置：{{FRONT_NAME}}。<a href="/setup">更换原始配置或前置节点</a>。更换前会断开当前链路并恢复系统代理。</p></section>
+</main></body></html>
