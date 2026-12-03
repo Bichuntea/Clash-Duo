@@ -1,0 +1,772 @@
+{
+  "verifiedDate": "2026-11-04",
+  "fileKey": "MpQhjhQuxs0EDIudEioe80",
+  "pageId": "124:2",
+  "defaultBrandId": "149:13",
+  "reviewId": "156:690",
+  "switchingSectionId": "225:1350",
+  "nodes": [
+    {
+      "id": "149:13",
+      "name": "Style=Brand",
+      "type": "COMPONENT",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": "149:21",
+      "name": "Style=Reverse",
+      "type": "COMPONENT",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": "149:29",
+      "name": "Style=MonoDark",
+      "type": "COMPONENT",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": "149:37",
+      "name": "Style=MonoLight",
+      "type": "COMPONENT",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "id": "149:45",
+      "name": "Clash Duo / Logo",
+      "type": "COMPONENT_SET",
+      "width": 1144,
+      "height": 304,
+      "variants": [
+        {
+          "id": "149:13",
+          "name": "Style=Brand"
+        },
+        {
+          "id": "149:21",
+          "name": "Style=Reverse"
+        },
+        {
+          "id": "149:29",
+          "name": "Style=MonoDark"
+        },
+        {
+          "id": "149:37",
+          "name": "Style=MonoLight"
+        }
+      ],
+      "properties": {
+        "Style": {
+          "type": "VARIANT",
+          "defaultValue": "Brand",
+          "variantOptions": [
+            "Brand",
+            "Reverse",
+            "MonoDark",
+            "MonoLight"
+          ]
+        }
+      }
+    },
+    {
+      "id": "149:145",
+      "name": "Clash Duo / Connection",
+      "type": "COMPONENT_SET",
+      "width": 1424,
+      "height": 584,
+      "variants": [
+        {
+          "id": "149:46",
+          "name": "Route=Normal, State=Disconnected"
+        },
+        {
+          "id": "149:57",
+          "name": "Route=Normal, State=Connecting"
+        },
+        {
+          "id": "149:68",
+          "name": "Route=Normal, State=Connected"
+        },
+        {
+          "id": "149:79",
+          "name": "Route=Normal, State=Error"
+        },
+        {
+          "id": "149:90",
+          "name": "Route=Chain, State=Disconnected"
+        },
+        {
+          "id": "149:101",
+          "name": "Route=Chain, State=Connecting"
+        },
+        {
+          "id": "149:112",
+          "name": "Route=Chain, State=Connected"
+        },
+        {
+          "id": "149:123",
+          "name": "Route=Chain, State=Degraded"
+        },
+        {
+          "id": "149:134",
+          "name": "Route=Chain, State=Error"
+        }
+      ],
+      "properties": {
+        "Route": {
+          "type": "VARIANT",
+          "defaultValue": "Normal",
+          "variantOptions": [
+            "Normal",
+            "Chain"
+          ]
+        },
+        "State": {
+          "type": "VARIANT",
+          "defaultValue": "Disconnected",
+          "variantOptions": [
+            "Disconnected",
+            "Connecting",
+            "Connected",
+            "Error",
+            "Degraded"
+          ]
+        }
+      }
+    },
+    {
+      "id": "149:326",
+      "name": "Clash Duo / Tray",
+      "type": "COMPONENT_SET",
+      "width": 528,
+      "height": 136,
+      "variants": [
+        {
+          "id": "149:146",
+          "name": "Route=Normal, State=Disconnected, Tone=Dark"
+        },
+        {
+          "id": "149:156",
+          "name": "Route=Normal, State=Connecting, Tone=Dark"
+        },
+        {
+          "id": "149:166",
+          "name": "Route=Normal, State=Connected, Tone=Dark"
+        },
+        {
+          "id": "149:176",
+          "name": "Route=Normal, State=Error, Tone=Dark"
+        },
+        {
+          "id": "149:186",
+          "name": "Route=Chain, State=Disconnected, Tone=Dark"
+        },
+        {
+          "id": "149:196",
+          "name": "Route=Chain, State=Connecting, Tone=Dark"
+        },
+        {
+          "id": "149:206",
+          "name": "Route=Chain, State=Connected, Tone=Dark"
+        },
+        {
+          "id": "149:216",
+          "name": "Route=Chain, State=Degraded, Tone=Dark"
+        },
+        {
+          "id": "149:226",
+          "name": "Route=Chain, State=Error, Tone=Dark"
+        },
+        {
+          "id": "149:236",
+          "name": "Route=Normal, State=Disconnected, Tone=Light"
+        },
+        {
+          "id": "149:246",
+          "name": "Route=Normal, State=Connecting, Tone=Light"
+        },
+        {
+          "id": "149:256",
+          "name": "Route=Normal, State=Connected, Tone=Light"
+        },
+        {
+          "id": "149:266",
+          "name": "Route=Normal, State=Error, Tone=Light"
+        },
+        {
+          "id": "149:276",
+          "name": "Route=Chain, State=Disconnected, Tone=Light"
+        },
+        {
+          "id": "149:286",
+          "name": "Route=Chain, State=Connecting, Tone=Light"
+        },
+        {
+          "id": "149:296",
+          "name": "Route=Chain, State=Connected, Tone=Light"
+        },
+        {
+          "id": "149:306",
+          "name": "Route=Chain, State=Degraded, Tone=Light"
+        },
+        {
+          "id": "149:316",
+          "name": "Route=Chain, State=Error, Tone=Light"
+        }
+      ],
+      "properties": {
+        "Route": {
+          "type": "VARIANT",
+          "defaultValue": "Normal",
+          "variantOptions": [
+            "Normal",
+            "Chain"
+          ]
+        },
+        "State": {
+          "type": "VARIANT",
+          "defaultValue": "Disconnected",
+          "variantOptions": [
+            "Disconnected",
+            "Connecting",
+            "Connected",
+            "Error",
+            "Degraded"
+          ]
+        },
+        "Tone": {
+          "type": "VARIANT",
+          "defaultValue": "Dark",
+          "variantOptions": [
+            "Dark",
+            "Light"
+          ]
+        }
+      }
+    },
+    {
+      "id": "149:384",
+      "name": "Clash Duo / Mode preview",
+      "type": "COMPONENT_SET",
+      "width": 1424,
+      "height": 304,
+      "variants": [
+        {
+          "id": "149:327",
+          "name": "Mode=System"
+        },
+        {
+          "id": "149:339",
+          "name": "Mode=TUN"
+        },
+        {
+          "id": "149:350",
+          "name": "Mode=Rule"
+        },
+        {
+          "id": "149:361",
+          "name": "Mode=Global"
+        },
+        {
+          "id": "149:373",
+          "name": "Mode=Direct"
+        }
+      ],
+      "properties": {
+        "Mode": {
+          "type": "VARIANT",
+          "defaultValue": "System",
+          "variantOptions": [
+            "System",
+            "TUN",
+            "Rule",
+            "Global",
+            "Direct"
+          ]
+        }
+      }
+    },
+    {
+      "id": "224:850",
+      "name": "Clash Duo / Runtime body",
+      "type": "COMPONENT_SET",
+      "width": 1704,
+      "height": 584,
+      "variants": [
+        {
+          "id": "224:760",
+          "name": "Route=Normal, Tone=Color, Detail=Standard"
+        },
+        {
+          "id": "224:768",
+          "name": "Route=Normal, Tone=Color, Detail=Small"
+        },
+        {
+          "id": "224:775",
+          "name": "Route=Chain, Tone=Color, Detail=Standard"
+        },
+        {
+          "id": "224:783",
+          "name": "Route=Chain, Tone=Color, Detail=Small"
+        },
+        {
+          "id": "224:790",
+          "name": "Route=Normal, Tone=Dark, Detail=Standard"
+        },
+        {
+          "id": "224:798",
+          "name": "Route=Normal, Tone=Dark, Detail=Small"
+        },
+        {
+          "id": "224:805",
+          "name": "Route=Chain, Tone=Dark, Detail=Standard"
+        },
+        {
+          "id": "224:813",
+          "name": "Route=Chain, Tone=Dark, Detail=Small"
+        },
+        {
+          "id": "224:820",
+          "name": "Route=Normal, Tone=Light, Detail=Standard"
+        },
+        {
+          "id": "224:828",
+          "name": "Route=Normal, Tone=Light, Detail=Small"
+        },
+        {
+          "id": "224:835",
+          "name": "Route=Chain, Tone=Light, Detail=Standard"
+        },
+        {
+          "id": "224:843",
+          "name": "Route=Chain, Tone=Light, Detail=Small"
+        }
+      ],
+      "properties": {
+        "Route": {
+          "type": "VARIANT",
+          "defaultValue": "Normal",
+          "variantOptions": [
+            "Normal",
+            "Chain"
+          ]
+        },
+        "Tone": {
+          "type": "VARIANT",
+          "defaultValue": "Color",
+          "variantOptions": [
+            "Color",
+            "Dark",
+            "Light"
+          ]
+        },
+        "Detail": {
+          "type": "VARIANT",
+          "defaultValue": "Standard",
+          "variantOptions": [
+            "Standard",
+            "Small"
+          ]
+        }
+      }
+    },
+    {
+      "id": "224:1037",
+      "name": "Clash Duo / Runtime badge",
+      "type": "COMPONENT_SET",
+      "width": 2824,
+      "height": 864,
+      "variants": [
+        {
+          "id": "224:851",
+          "name": "Symbol=Disconnected, Tone=Color"
+        },
+        {
+          "id": "224:857",
+          "name": "Symbol=Connecting, Tone=Color"
+        },
+        {
+          "id": "224:863",
+          "name": "Symbol=Connected, Tone=Color"
+        },
+        {
+          "id": "224:869",
+          "name": "Symbol=Degraded, Tone=Color"
+        },
+        {
+          "id": "224:875",
+          "name": "Symbol=Error, Tone=Color"
+        },
+        {
+          "id": "224:881",
+          "name": "Symbol=System, Tone=Color"
+        },
+        {
+          "id": "224:888",
+          "name": "Symbol=TUN, Tone=Color"
+        },
+        {
+          "id": "224:894",
+          "name": "Symbol=Rule, Tone=Color"
+        },
+        {
+          "id": "224:900",
+          "name": "Symbol=Global, Tone=Color"
+        },
+        {
+          "id": "224:907",
+          "name": "Symbol=Direct, Tone=Color"
+        },
+        {
+          "id": "224:913",
+          "name": "Symbol=Disconnected, Tone=Dark"
+        },
+        {
+          "id": "224:919",
+          "name": "Symbol=Connecting, Tone=Dark"
+        },
+        {
+          "id": "224:925",
+          "name": "Symbol=Connected, Tone=Dark"
+        },
+        {
+          "id": "224:931",
+          "name": "Symbol=Degraded, Tone=Dark"
+        },
+        {
+          "id": "224:937",
+          "name": "Symbol=Error, Tone=Dark"
+        },
+        {
+          "id": "224:943",
+          "name": "Symbol=System, Tone=Dark"
+        },
+        {
+          "id": "224:950",
+          "name": "Symbol=TUN, Tone=Dark"
+        },
+        {
+          "id": "224:956",
+          "name": "Symbol=Rule, Tone=Dark"
+        },
+        {
+          "id": "224:962",
+          "name": "Symbol=Global, Tone=Dark"
+        },
+        {
+          "id": "224:969",
+          "name": "Symbol=Direct, Tone=Dark"
+        },
+        {
+          "id": "224:975",
+          "name": "Symbol=Disconnected, Tone=Light"
+        },
+        {
+          "id": "224:981",
+          "name": "Symbol=Connecting, Tone=Light"
+        },
+        {
+          "id": "224:987",
+          "name": "Symbol=Connected, Tone=Light"
+        },
+        {
+          "id": "224:993",
+          "name": "Symbol=Degraded, Tone=Light"
+        },
+        {
+          "id": "224:999",
+          "name": "Symbol=Error, Tone=Light"
+        },
+        {
+          "id": "224:1005",
+          "name": "Symbol=System, Tone=Light"
+        },
+        {
+          "id": "224:1012",
+          "name": "Symbol=TUN, Tone=Light"
+        },
+        {
+          "id": "224:1018",
+          "name": "Symbol=Rule, Tone=Light"
+        },
+        {
+          "id": "224:1024",
+          "name": "Symbol=Global, Tone=Light"
+        },
+        {
+          "id": "224:1031",
+          "name": "Symbol=Direct, Tone=Light"
+        }
+      ],
+      "properties": {
+        "Symbol": {
+          "type": "VARIANT",
+          "defaultValue": "Disconnected",
+          "variantOptions": [
+            "Disconnected",
+            "Connecting",
+            "Connected",
+            "Degraded",
+            "Error",
+            "System",
+            "TUN",
+            "Rule",
+            "Global",
+            "Direct"
+          ]
+        },
+        "Tone": {
+          "type": "VARIANT",
+          "defaultValue": "Color",
+          "variantOptions": [
+            "Color",
+            "Dark",
+            "Light"
+          ]
+        }
+      }
+    },
+    {
+      "id": "224:1470",
+      "name": "Clash Duo / Switchable icon",
+      "type": "COMPONENT",
+      "width": 256,
+      "height": 256,
+      "properties": {
+        "Main mark#224:0": {
+          "type": "INSTANCE_SWAP",
+          "defaultValue": "224:775",
+          "preferredValues": [
+            {
+              "type": "COMPONENT_SET",
+              "key": "dc3ac3bd8782e9bda375df76c0c1494407d7fa37"
+            }
+          ]
+        },
+        "Badge#224:1": {
+          "type": "INSTANCE_SWAP",
+          "defaultValue": "224:863",
+          "preferredValues": [
+            {
+              "type": "COMPONENT_SET",
+              "key": "f139c1efcce7486fcee6969905924f88e0ff49c7"
+            }
+          ]
+        },
+        "Show badge#224:2": {
+          "type": "BOOLEAN",
+          "defaultValue": true
+        }
+      }
+    },
+    {
+      "id": "156:690",
+      "name": "Clash Duo · Logo 与运行状态设计稿",
+      "type": "FRAME",
+      "width": 1440,
+      "height": 3329
+    },
+    {
+      "id": "225:1350",
+      "name": "05 · Easy switching",
+      "type": "FRAME",
+      "width": 1344,
+      "height": 556
+    }
+  ],
+  "assets": [
+    {
+      "name": "clash-duo-brand",
+      "nodeId": "149:13",
+      "path": "design/logo/assets/clash-duo-brand.svg",
+      "canvas": [
+        256,
+        256
+      ],
+      "source": "Figma export, unchanged"
+    },
+    {
+      "name": "clash-duo-reverse",
+      "nodeId": "149:21",
+      "path": "design/logo/assets/clash-duo-reverse.svg",
+      "canvas": [
+        256,
+        256
+      ],
+      "source": "Figma export, unchanged"
+    },
+    {
+      "name": "clash-duo-mono-dark",
+      "nodeId": "149:29",
+      "path": "design/logo/assets/clash-duo-mono-dark.svg",
+      "canvas": [
+        256,
+        256
+      ],
+      "source": "Figma export, unchanged"
+    },
+    {
+      "name": "clash-duo-mono-light",
+      "nodeId": "149:37",
+      "path": "design/logo/assets/clash-duo-mono-light.svg",
+      "canvas": [
+        256,
+        256
+      ],
+      "source": "Figma export, unchanged"
+    },
+    {
+      "name": "normal-connected",
+      "nodeId": "149:68",
+      "path": "design/logo/assets/normal-connected.svg",
+      "canvas": [
+        256,
+        256
+      ],
+      "source": "Figma export, unchanged"
+    },
+    {
+      "name": "chain-connected",
+      "nodeId": "149:112",
+      "path": "design/logo/assets/chain-connected.svg",
+      "canvas": [
+        256,
+        256
+      ],
+      "source": "Figma export, unchanged"
+    },
+    {
+      "name": "route-normal-body",
+      "nodeId": "224:760",
+      "path": "design/logo/assets/route-normal-body.svg",
+      "canvas": [
+        256,
+        256
+      ],
+      "source": "Figma export, unchanged"
+    },
+    {
+      "name": "route-chain-body",
+      "nodeId": "224:775",
+      "path": "design/logo/assets/route-chain-body.svg",
+      "canvas": [
+        256,
+        256
+      ],
+      "source": "Figma export, unchanged"
+    },
+    {
+      "name": "badge-disconnected",
+      "nodeId": "224:851",
+      "path": "design/logo/assets/badge-disconnected.svg",
+      "canvas": [
+        256,
+        256
+      ],
+      "source": "Figma export, unchanged"
+    },
+    {
+      "name": "badge-connecting",
+      "nodeId": "224:857",
+      "path": "design/logo/assets/badge-connecting.svg",
+      "canvas": [
+        256,
+        256
+      ],
+      "source": "Figma export, unchanged"
+    },
+    {
+      "name": "badge-connected",
+      "nodeId": "224:863",
+      "path": "design/logo/assets/badge-connected.svg",
+      "canvas": [
+        256,
+        256
+      ],
+      "source": "Figma export, unchanged"
+    },
+    {
+      "name": "badge-degraded",
+      "nodeId": "224:869",
+      "path": "design/logo/assets/badge-degraded.svg",
+      "canvas": [
+        256,
+        256
+      ],
+      "source": "Figma export, unchanged"
+    },
+    {
+      "name": "badge-error",
+      "nodeId": "224:875",
+      "path": "design/logo/assets/badge-error.svg",
+      "canvas": [
+        256,
+        256
+      ],
+      "source": "Figma export, unchanged"
+    },
+    {
+      "name": "badge-system",
+      "nodeId": "224:881",
+      "path": "design/logo/assets/badge-system.svg",
+      "canvas": [
+        256,
+        256
+      ],
+      "source": "Figma export, unchanged"
+    },
+    {
+      "name": "badge-tun",
+      "nodeId": "224:888",
+      "path": "design/logo/assets/badge-tun.svg",
+      "canvas": [
+        256,
+        256
+      ],
+      "source": "Figma export, unchanged"
+    },
+    {
+      "name": "badge-rule",
+      "nodeId": "224:894",
+      "path": "design/logo/assets/badge-rule.svg",
+      "canvas": [
+        256,
+        256
+      ],
+      "source": "Figma export, unchanged"
+    },
+    {
+      "name": "badge-global",
+      "nodeId": "224:900",
+      "path": "design/logo/assets/badge-global.svg",
+      "canvas": [
+        256,
+        256
+      ],
+      "source": "Figma export, unchanged"
+    },
+    {
+      "name": "badge-direct",
+      "nodeId": "224:907",
+      "path": "design/logo/assets/badge-direct.svg",
+      "canvas": [
+        256,
+        256
+      ],
+      "source": "Figma export, unchanged"
+    }
+  ],
+  "pngPreview": "design/logo/assets/clash-duo-brand-preview.png",
+  "priority": [
+    "Error",
+    "Degraded",
+    "Connecting",
+    "Connected",
+    "Disconnected"
+  ],
+  "defaultBrandHasBadge": false,
+  "sourceDesignModified": false
+}

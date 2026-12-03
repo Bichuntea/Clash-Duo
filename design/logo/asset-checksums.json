@@ -1,0 +1,97 @@
+[
+  {
+    "file": "badge-connected.svg",
+    "bytes": 665,
+    "sha256": "bc4529a5d33e492453f378ac06fad3cd4f975aa58901d3da2fc8a0f70f9f6f8f"
+  },
+  {
+    "file": "badge-connecting.svg",
+    "bytes": 1015,
+    "sha256": "f26f1c3bf8baba68cccc4f2a9b57382ef1c575265cfd6a112fe5019f48b8150f"
+  },
+  {
+    "file": "badge-degraded.svg",
+    "bytes": 662,
+    "sha256": "99202aadbd5da1f594f309d06ac3f15fdeb8c684c204c880dba106574071f98d"
+  },
+  {
+    "file": "badge-direct.svg",
+    "bytes": 681,
+    "sha256": "a7c3dbe2c212dd4b010dceb5a9feb0e1d060deb3f3fc4b6b99771e2e4065a908"
+  },
+  {
+    "file": "badge-disconnected.svg",
+    "bytes": 648,
+    "sha256": "cc7ceb11281d415f0f86ca2bd15c32941e5e25c3bcdb2b350c9f9ec89848e17f"
+  },
+  {
+    "file": "badge-error.svg",
+    "bytes": 673,
+    "sha256": "3b5c0d0911397245da19d9d883d637099c8f6ced913ea8c46825b2d92ae0ac90"
+  },
+  {
+    "file": "badge-global.svg",
+    "bytes": 1016,
+    "sha256": "c7c70f11dd94db2f47d11e4e7aa7c716c48ec45bf8503d4340f191319b31fdef"
+  },
+  {
+    "file": "badge-rule.svg",
+    "bytes": 676,
+    "sha256": "d409d21f59d6c03673ca4bf7928849b29427eea0387cf58a5b42b97557bac36e"
+  },
+  {
+    "file": "badge-system.svg",
+    "bytes": 994,
+    "sha256": "6ab3d6a35005aaed9c7a97b82b22ad2124465a7509040e88eefe981ab20a0348"
+  },
+  {
+    "file": "badge-tun.svg",
+    "bytes": 658,
+    "sha256": "6ff45c829dfb6fe68cc702734c0d3ecaf409af16950e8c5254dc1885571894ad"
+  },
+  {
+    "file": "chain-connected.svg",
+    "bytes": 17486,
+    "sha256": "a218649d621acc7e7f4091570cb4ab9d1ccca387b18cddfe8bc6b254f4e5f3e6"
+  },
+  {
+    "file": "clash-duo-brand-preview.png",
+    "bytes": 20330,
+    "sha256": "76f1dfb2a1cdd23e2f223a262fa5ea876c22e18e5718e358174eecaff88a41be"
+  },
+  {
+    "file": "clash-duo-brand.svg",
+    "bytes": 16802,
+    "sha256": "6ea39270fae3edfff3c2ede47e00c841088fe7c5116f737865f25b790b6e885e"
+  },
+  {
+    "file": "clash-duo-mono-dark.svg",
+    "bytes": 16805,
+    "sha256": "41fc870fe8b82114e7b7c83b7e0ab08e41f098ab9e501108b3f666ca31b309e3"
+  },
+  {
+    "file": "clash-duo-mono-light.svg",
+    "bytes": 16796,
+    "sha256": "f7f1d8b8ea1fb49b152324fa15967164b824ce0ac898f9e8d8d6587dd4b8bd0a"
+  },
+  {
+    "file": "clash-duo-reverse.svg",
+    "bytes": 16796,
+    "sha256": "15de5769163e17c74ac8e5b1bf82df18201d1cef6ae73f9ee59d9873fec30607"
+  },
+  {
+    "file": "normal-connected.svg",
+    "bytes": 2017,
+    "sha256": "57da2e80458b21b50c60fc83f5e27f0a0627096cdd9f1b42ed6e7e2bb576f3b7"
+  },
+  {
+    "file": "route-chain-body.svg",
+    "bytes": 17019,
+    "sha256": "ff8318fd80e6773b120d20d89427288db9b9ec29e5a5e06aded2c8c1623786ed"
+  },
+  {
+    "file": "route-normal-body.svg",
+    "bytes": 1552,
+    "sha256": "9d6309c9aafa4fca76d5e0023e717d9c877474d6c02bceaa50eea5742e318e87"
+  }
+]

@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>Clash Duo</title>
+<style>
+*{box-sizing:border-box} html,body{width:1200px;height:380px;margin:0;overflow:hidden}
+body{font-family:"Segoe UI","Microsoft YaHei UI","Microsoft YaHei",sans-serif}
+.banner{height:100%;position:relative;overflow:hidden;border:1px solid #28483e;border-radius:22px;color:#f1f5ee;background:linear-gradient(111deg,#102721,#152e26 68%,#1a382e);display:grid;grid-template-columns:540px 1fr;align-items:center;padding:0 54px}
+.copy{position:relative;z-index:1}
+.brand{display:flex;align-items:center;gap:16px;font-weight:650;font-size:25px;letter-spacing:-.45px}
+.mark{height:64px;width:64px;display:grid;place-items:center;border-radius:15px;background:#f5f6ef;border:1px solid #fff;box-shadow:0 2px 8px #08191245}
+.mark img{width:52px;height:52px;display:block}
+h1{white-space:nowrap;font-size:51px;line-height:1.24;letter-spacing:-1px;margin:30px 0 14px;font-weight:700}
+p{font-size:23px;line-height:1.5;color:#bdcec5;margin:0;font-weight:400}
+.diagram{position:relative;border:1px solid #47665b;border-radius:17px;background:linear-gradient(142deg,#233e34,#1a332b);padding:25px 24px}
+h2{margin:0;color:#eff5ee;font-size:22px;line-height:1.3;font-weight:600}
+.route{display:grid;grid-template-columns:1fr 24px 1fr 24px 1.25fr;align-items:center;margin:22px 0 0}
+.node{height:88px;border:1px solid #4a685e;border-radius:11px;background:#2a453b;display:flex;justify-content:center;align-items:center;flex-direction:column;gap:7px;color:#e4eee7;font-size:17px;font-weight:600;white-space:nowrap}
+.node.exit{border-color:#a0ceaa;color:#17352a;background:#ddf0de}
+.node svg{width:24px;height:24px;stroke-width:1.6;fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round}
+.arrow{margin:auto;width:18px;height:14px;stroke:#a5bdb0;fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.note{margin-top:16px;color:#bfd1c6;text-align:right;font-size:15px;line-height:1.3;letter-spacing:.1px}
+.banner{
+ isolation:isolate;border-color:#b9d2c9;color:#142e2b;
+ background:
+ radial-gradient(ellipse at 82% 95%,#a4ccbe,transparent 58%),
+ radial-gradient(ellipse at 18% -14%,#ffffff,transparent 57%),
+ linear-gradient(110deg,#eaf2f3 12%,#d6e8e5 53%,#b6d5cd);
+ box-shadow:inset 0 1px 0 #ffffffd9
+}
+.banner::before{
+ content:"";position:absolute;z-index:-1;pointer-events:none;
+ top:-285px;left:420px;width:900px;height:590px;
+ border-radius:48%;transform:rotate(-25deg);
+ border:1px solid #ffffffb5;
+ background:linear-gradient(173deg,#fff0 31%,#f8fffd6b 69%,#f7fffc9c 79%,#ebfff45c 83%,#badbd287 100%);
+ box-shadow:inset 0 -13px 30px #fff9,0 16px 43px #4f887a26;
+}
+.banner::after{
+ content:"";position:absolute;z-index:-1;pointer-events:none;
+ top:308px;left:-325px;width:900px;height:205px;
+ transform:rotate(12deg);border-radius:48%;
+ background:linear-gradient(180deg,#ffffff9c,#ffffff05 64%);
+ box-shadow:0 -1px 0 #fff8,0 -10px 52px #fff5;
+}
+.brand{font-size:19px;font-weight:650;letter-spacing:.14em;color:#1f5e51;gap:10px}
+.brand::before{content:"";width:19px;height:1px;background:#3d8071}
+p{color:#355951}
+.diagram{
+ overflow:hidden;border-color:#ffffffb9;
+ background:linear-gradient(147deg,#ffffffe0 3%,#f9fffd8a 46%,#e4f5ed80 100%);
+ box-shadow:inset 0 1px 0 #fff,0 12px 29px #356a5d29;
+ backdrop-filter:blur(17px);
+}
+.diagram::before{
+ content:"";position:absolute;inset:0;pointer-events:none;
+ background:linear-gradient(129deg,transparent 44%,#ffffff70 61%,transparent 75%);
+}
+.diagram>*{position:relative}
+h2{color:#25443e}
+.node{background:linear-gradient(#ffffffb0,#f6fffc63);border-color:#83a99d58;color:#203e39;box-shadow:inset 0 1px 0 #fffc}
+.node.exit{background:linear-gradient(145deg,#48887c,#255e53);color:#fff;border-color:#317264;box-shadow:inset 0 1px 0 #b3ded3a3,0 4px 12px #2c6d5b34}
+.arrow{stroke:#50796d}
+.note{color:#335a51}
+</style></head><body>
+<main class="banner">
+<section class="copy">
+<div class="brand">链式代理</div>
+<h1>住宅 IP 作为落地出口</h1>
+<p>接入已购的 HTTP 或 SOCKS5 住宅代理</p>
+</section>
+<section class="diagram">
+<h2>连接路径</h2>
+<div class="route">
+<div class="node"><svg viewBox="0 0 24 24"><rect x="3.5" y="4.5" width="17" height="12" rx="2"/><path d="M8 20h8m-4-3.5V20"/></svg>本机</div>
+<svg class="arrow" viewBox="0 0 18 14"><path d="M2 7h13M11 3l4 4-4 4"/></svg>
+<div class="node"><svg viewBox="0 0 24 24"><path d="M4 16a8 8 0 0 1 16 0M7 19h10m-5-3 3.5-4.5"/><circle cx="12" cy="16" r="1.25"/></svg>加速节点</div>
+<svg class="arrow" viewBox="0 0 18 14"><path d="M2 7h13M11 3l4 4-4 4"/></svg>
+<div class="node exit"><svg viewBox="0 0 24 24"><path d="m3.5 11 8.5-7 8.5 7M5.5 9.5V20h13V9.5M10 20v-5h4v5"/></svg>住宅代理出口</div>
+</div><div class="note">目标网站看到的是住宅出口 IP</div>
+</section>
+</main></body></html>

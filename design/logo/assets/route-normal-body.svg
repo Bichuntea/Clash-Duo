@@ -1,0 +1,17 @@
+<svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="256" height="256" fill="#F5F5F5"/>
+<g id="Clash Duo / Runtime body">
+<g id="Route=Normal, Tone=Color, Detail=Standard">
+<g id="Editable vectors">
+<g id="Group">
+<path id="head-left" d="M108.1 61.1H80.84L47.94 27.26L40.42 86.48C21.62 109.98 20.68 146.64 31.96 172.02C44.18 198.34 68.62 211.5 98.7 205.86L108.1 203.98" stroke="#20262D" stroke-width="19.74" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="head-right" d="M132.54 61.1H159.8L192.7 27.26L200.22 86.48C219.02 109.98 219.96 146.64 208.68 172.02C196.46 198.34 172.02 211.5 141.94 205.86L132.54 203.98" stroke="#62966C" stroke-width="19.74" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="eye-left" d="M80.8399 158.86C96.4143 158.86 109.04 149.601 109.04 138.18C109.04 126.759 96.4143 117.5 80.8399 117.5C65.2655 117.5 52.6399 126.759 52.6399 138.18C52.6399 149.601 65.2655 158.86 80.8399 158.86Z" stroke="#20262D" stroke-width="6.58" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="eye-right" d="M159.8 158.86C175.375 158.86 188 149.601 188 138.18C188 126.759 175.375 117.5 159.8 117.5C144.226 117.5 131.6 126.759 131.6 138.18C131.6 149.601 144.226 158.86 159.8 158.86Z" stroke="#20262D" stroke-width="6.58" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="mouth" d="M111.86 173.9C117.5 176.407 123.14 176.407 128.78 173.9" stroke="#20262D" stroke-width="3.76" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+</g>
+</g>
+</svg>
+

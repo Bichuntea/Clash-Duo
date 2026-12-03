@@ -1,0 +1,278 @@
+{
+  "date": "2026-11-04",
+  "pageId": "124:2",
+  "reviewId": "156:690",
+  "sectionId": "225:1350",
+  "sets": {
+    "body": "224:850",
+    "badge": "224:1037"
+  },
+  "body": {
+    "Normal/Color/Standard": "224:760",
+    "Normal/Color/Small": "224:768",
+    "Chain/Color/Standard": "224:775",
+    "Chain/Color/Small": "224:783",
+    "Normal/Dark/Standard": "224:790",
+    "Normal/Dark/Small": "224:798",
+    "Chain/Dark/Standard": "224:805",
+    "Chain/Dark/Small": "224:813",
+    "Normal/Light/Standard": "224:820",
+    "Normal/Light/Small": "224:828",
+    "Chain/Light/Standard": "224:835",
+    "Chain/Light/Small": "224:843"
+  },
+  "badge": {
+    "Disconnected/Color": "224:851",
+    "Connecting/Color": "224:857",
+    "Connected/Color": "224:863",
+    "Degraded/Color": "224:869",
+    "Error/Color": "224:875",
+    "System/Color": "224:881",
+    "TUN/Color": "224:888",
+    "Rule/Color": "224:894",
+    "Global/Color": "224:900",
+    "Direct/Color": "224:907",
+    "Disconnected/Dark": "224:913",
+    "Connecting/Dark": "224:919",
+    "Connected/Dark": "224:925",
+    "Degraded/Dark": "224:931",
+    "Error/Dark": "224:937",
+    "System/Dark": "224:943",
+    "TUN/Dark": "224:950",
+    "Rule/Dark": "224:956",
+    "Global/Dark": "224:962",
+    "Direct/Dark": "224:969",
+    "Disconnected/Light": "224:975",
+    "Connecting/Light": "224:981",
+    "Connected/Light": "224:987",
+    "Degraded/Light": "224:993",
+    "Error/Light": "224:999",
+    "System/Light": "224:1005",
+    "TUN/Light": "224:1012",
+    "Rule/Light": "224:1018",
+    "Global/Light": "224:1024",
+    "Direct/Light": "224:1031"
+  },
+  "control": {
+    "id": "224:1470",
+    "properties": {
+      "bodyKey": "Main mark#224:0",
+      "badgeKey": "Badge#224:1",
+      "showKey": "Show badge#224:2"
+    }
+  },
+  "composition": [
+    {
+      "id": "149:46",
+      "body": "224:760",
+      "badge": "224:851",
+      "size": 256
+    },
+    {
+      "id": "149:57",
+      "body": "224:760",
+      "badge": "224:857",
+      "size": 256
+    },
+    {
+      "id": "149:68",
+      "body": "224:760",
+      "badge": "224:863",
+      "size": 256
+    },
+    {
+      "id": "149:79",
+      "body": "224:760",
+      "badge": "224:875",
+      "size": 256
+    },
+    {
+      "id": "149:90",
+      "body": "224:775",
+      "badge": "224:851",
+      "size": 256
+    },
+    {
+      "id": "149:101",
+      "body": "224:775",
+      "badge": "224:857",
+      "size": 256
+    },
+    {
+      "id": "149:112",
+      "body": "224:775",
+      "badge": "224:863",
+      "size": 256
+    },
+    {
+      "id": "149:123",
+      "body": "224:775",
+      "badge": "224:869",
+      "size": 256
+    },
+    {
+      "id": "149:134",
+      "body": "224:775",
+      "badge": "224:875",
+      "size": 256
+    },
+    {
+      "id": "149:146",
+      "body": "224:798",
+      "badge": "224:913",
+      "size": 32
+    },
+    {
+      "id": "149:156",
+      "body": "224:798",
+      "badge": "224:919",
+      "size": 32
+    },
+    {
+      "id": "149:166",
+      "body": "224:798",
+      "badge": "224:925",
+      "size": 32
+    },
+    {
+      "id": "149:176",
+      "body": "224:798",
+      "badge": "224:937",
+      "size": 32
+    },
+    {
+      "id": "149:186",
+      "body": "224:813",
+      "badge": "224:913",
+      "size": 32
+    },
+    {
+      "id": "149:196",
+      "body": "224:813",
+      "badge": "224:919",
+      "size": 32
+    },
+    {
+      "id": "149:206",
+      "body": "224:813",
+      "badge": "224:925",
+      "size": 32
+    },
+    {
+      "id": "149:216",
+      "body": "224:813",
+      "badge": "224:931",
+      "size": 32
+    },
+    {
+      "id": "149:226",
+      "body": "224:813",
+      "badge": "224:937",
+      "size": 32
+    },
+    {
+      "id": "149:236",
+      "body": "224:828",
+      "badge": "224:975",
+      "size": 32
+    },
+    {
+      "id": "149:246",
+      "body": "224:828",
+      "badge": "224:981",
+      "size": 32
+    },
+    {
+      "id": "149:256",
+      "body": "224:828",
+      "badge": "224:987",
+      "size": 32
+    },
+    {
+      "id": "149:266",
+      "body": "224:828",
+      "badge": "224:999",
+      "size": 32
+    },
+    {
+      "id": "149:276",
+      "body": "224:843",
+      "badge": "224:975",
+      "size": 32
+    },
+    {
+      "id": "149:286",
+      "body": "224:843",
+      "badge": "224:981",
+      "size": 32
+    },
+    {
+      "id": "149:296",
+      "body": "224:843",
+      "badge": "224:987",
+      "size": 32
+    },
+    {
+      "id": "149:306",
+      "body": "224:843",
+      "badge": "224:993",
+      "size": 32
+    },
+    {
+      "id": "149:316",
+      "body": "224:843",
+      "badge": "224:999",
+      "size": 32
+    },
+    {
+      "id": "149:327",
+      "body": "224:775",
+      "badge": "224:881",
+      "size": 256
+    },
+    {
+      "id": "149:339",
+      "body": "224:775",
+      "badge": "224:888",
+      "size": 256
+    },
+    {
+      "id": "149:350",
+      "body": "224:775",
+      "badge": "224:894",
+      "size": 256
+    },
+    {
+      "id": "149:361",
+      "body": "224:775",
+      "badge": "224:900",
+      "size": 256
+    },
+    {
+      "id": "149:373",
+      "body": "224:775",
+      "badge": "224:907",
+      "size": 256
+    }
+  ],
+  "validation": {
+    "propertyTrials": 10,
+    "alignmentErrors": [],
+    "reviewBounds": {
+      "width": 1440,
+      "height": 3329
+    },
+    "preferredPickers": true
+  },
+  "geometry": {
+    "canvas": 256,
+    "badgeCenter": [
+      196,
+      196
+    ],
+    "badgeDiameter": 112,
+    "fieldOpacity": 0.9,
+    "glyphOpacity": 1
+  },
+  "applicationIntegration": false
+}

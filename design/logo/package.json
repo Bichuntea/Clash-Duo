@@ -1,0 +1,11 @@
+{
+  "name": "clash-duo-brand-assets",
+  "private": true,
+  "scripts": {
+    "build": "node ../../scripts/build-brand-assets.cjs",
+    "verify": "node verify-handoff.cjs"
+  },
+  "devDependencies": {
+    "sharp": "0.35.5"
+  }
+}
